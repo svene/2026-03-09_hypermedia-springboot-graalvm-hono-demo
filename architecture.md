@@ -24,7 +24,7 @@ on the result yields the HTML. There is no `hono/jsx`, no `renderToString`, no v
 project-root/
 ├── pom.xml                    # Spring Boot 4.0.3, GraalVM polyglot/js 25.0.2, typescript-generator, gmavenplus
 ├── package.json               # esbuild + hono (only)
-├── tsconfig.json              # { "strict": true }  — no jsx settings
+├── tsconfig.json              # strict, moduleResolution "bundler" (Hono 5)  — no jsx settings
 ├── watch.ts                   # Bun watcher: re-bundles ssr.js on any .ts change under src/main/java
 ├── Dockerfile                 # 3-stage: esbuild → mvn package → GraalVM JDK runtime
 ├── src/main/java/org/svenehrke/demo/
